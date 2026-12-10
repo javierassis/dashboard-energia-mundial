@@ -129,7 +129,7 @@ with st.sidebar:
         "Fuentes específicas",
         opciones_fuente,
         default=opciones_fuente,
-        help="Suprime o adicione fuentes para comparar.",
+        help="Suprima o adicione fuentes para comparar.",
         key=f"f_fuentes_{grupo_sel}",  # un estado por tipo de fuente
     )
 
@@ -185,7 +185,7 @@ dff = base_grupo[filtro].copy()
 # ---------------------------------------------------------------------------
 # 5. Encabezado
 # ---------------------------------------------------------------------------
-st.title("⚡ ¿Cual es la forma que se  produce la electricidad en el mundo?")
+st.title("⚡ ¿Cuál es la forma en que se produce la electricidad en el mundo?")
 st.markdown(
     "Tablero interactivo de las **34 936 plantas de generación eléctrica** de "
     "**167 países** registradas en la *Global Power Plant Database* del World "
@@ -264,7 +264,7 @@ with tab_expl:
              "habitual de la selección (regla del rango intercuartílico de la Tarea 3).",
     )
     st.caption(
-        "Cómo Interpretarlo: cuando el promedio de arriba es mucho mayor que la planta típica, "
+        "Cómo interpretarlo: cuando el promedio de arriba es mucho mayor que la planta típica, "
         "unas pocas plantas gigantes están elevando el promedio."
     )
 
